@@ -2,7 +2,9 @@ Welcome to **EatKun Wiki**!
 
 # License
 
-This [Wiki](https://github.com/OneSitos/EatKun.wiki) of this project are authorized to **use [Creative Commons Attribution 4.0 International Public License](https://raw.githubusercontent.com/OneSitos/EatKun/refs/heads/main/LICENSE-text)**. When using these texts, please indicate the source.
+This project is authorized by **[MIT License](https://raw.githubusercontent.com/OneSitos/EatKun/refs/heads/main/LICENSE-code)**. When using this project, please indicate the source/original author.
+
+`README.md` / `README_EN.md` and this [Wiki](https://github.com/OneSitos/EatKun.wiki) of this project are authorized to **use [Creative Commons Attribution 4.0 International Public License](https://raw.githubusercontent.com/OneSitos/EatKun/refs/heads/main/LICENSE-text)**. When using these texts, please indicate the source.
 
 # Disclaimer
 
