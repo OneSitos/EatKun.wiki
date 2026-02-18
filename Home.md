@@ -14,8 +14,8 @@ The content of `static/image` and `static/music` comes from the [爱给网](http
 
 # Language
 
-[English](https://github.com/EatKun/en.wiki)
+[English](https://github.com/EatKun/en/wiki)
 |
-[简体中文](https://github.com/EatKun/zh_hans.wiki)
+[简体中文](https://github.com/EatKun/zh_hans/wiki)
 |
-[繁體中文](https://github.com/EatKun/zh_hant.wiki)
+[繁體中文](https://github.com/EatKun/zh_hant/wiki)
